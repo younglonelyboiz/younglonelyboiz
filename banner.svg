@@ -187,7 +187,7 @@
   <!-- Central Title Text (Gently floating) -->
   <g class="title-container" filter="url(#softGlow)">
     <text x="50%" y="158" text-anchor="middle" font-family="'Fira Code', -apple-system, monospace" font-size="18" font-weight="700" fill="#0369a1" letter-spacing="2">
-      SOFTWARE & AI ENGINEER
+      SOFTWARE / AI ENGINEER
     </text>
   </g>
 </svg>
